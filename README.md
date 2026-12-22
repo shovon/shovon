@@ -1,34 +1,22 @@
 ### Hi there 👋
 
-I'm Sal. I'm working on a **[local-first block-based note-taking software](https://github.com/shovon/pbnotes)**, that specifically features backlinking like Logseq and Roam Research; an insanely useful feature that I rely on heavily.
+I'm Sal, and I'm an **AI Systems & TypeScript Engineer** building portable LLM infrastructure, local-first software, and research-to-code systems.
 
-When stuck, I just code on stuff. Recently I've developed a keen curiosity on cryptography, and so, I've been doing a lot of that.
+### Featured Work
 
-Past open source projects that I worked on:
+- **[ai-patterns](https://github.com/shovon/ai-patterns)** ([docs](https://shovon.github.io/ai-patterns/)) — Modular TypeScript libraries for cross-vendor LLM streaming, plain-JSON conversation histories, and open agent-loop primitives without closed SDK lock-in. Scored **36/36 (100%)** on a 5-way benchmark against Vercel AI SDK and FreeHand ($3.386, 53.7s avg).
+- **[stc](https://github.com/shovon/stc)** — Zero-dependency TypeScript implementation of DeepSeek's Spatiotemporal Composability paper (*changes that carry their own undo*), built with law-based tests.
+- **[Pb Notes](http://pbnotes.app/)** — Note-taking software built around a local-first sync paradigm (add repo or site link here).
 
-- **[go-eccfrog512ck2](https://github.com/shovon/go-eccfrog512ck2)**, a Go implementation of the EccFrog512ck2 Weierstrass curve family for elliptic curve cryptography
-- **[Hyperguard](https://github.com/shovon/hyperguard)**, an elegant data validation library for TypeScript
-- My blog: [blog.salrahman.com](https://blog.salrahman.com)
+### What I Work On
 
-Me fiddling around with Raytracing in various languages here:
+- Custom AI agent harnesses, evaluation benchmarks, and vendor-neutral LLM architecture
+- Local-first sync, client-side state modeling, and production TypeScript systems
+- Turning research papers into clean, testable libraries
 
-- [C](https://github.com/shovon/raytracing-c)
-- [Rust](https://github.com/shovon/raytracing-rust)
-- [C++](https://github.com/shovon/raytracing-cpp)
-- [V](https://github.com/shovon/raytracing-vlang)
-- [Go](https://github.com/shovon/raytracing-golang)
+### Work With Me
 
-<!--
-**shovon/shovon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm open to **senior/staff engineering roles**, **architecture reviews**, and **focused contract builds** around AI systems, local-first apps, and TypeScript infrastructure.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: [salrahman.com](https://salrahman.com/)
+- Writing: [blog.salrahman.com](https://blog.salrahman.com/)
