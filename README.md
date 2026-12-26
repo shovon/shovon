@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Sal, and I'm an **AI Systems & TypeScript Engineer** building portable LLM infrastructure, local-first software, and research-to-code systems.
+I'm Sal, and I'm an **AI Systems & TypeScript & Go Engineer** building portable LLM infrastructure, local-first software, and research-to-code systems.
 
 ### Featured Work
 
